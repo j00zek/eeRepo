@@ -602,40 +602,40 @@ Description:  dynamiczna regulacja jasno\xc5\x9bci LCD w u\xc5\x9bpieniu
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74
-Version: 26.11.28.0723
+Version: 26.11.29.0703
 Depends: enigma2-plugin-systemplugins-serviceapp, libxml2, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 5c3f51ead93ad1d39eef7e80cdd3cdb7
-Size: 9454388
-Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74_26.11.28.0723_all.ipk
+MD5Sum: d2cfa965357a079d247f3523b0e59caf
+Size: 9453228
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74_26.11.29.0703_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.12
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2
-Version: 26.11.28.0722
+Version: 26.11.29.0702
 Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 2a94e816fe1c23a09c5dcd81df439337
-Size: 9605556
-Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2_26.11.28.0722_all.ipk
+MD5Sum: 459feaf08d932523b5eaf4c36ad40d10
+Size: 9606184
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2_26.11.29.0702_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.13
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314
-Version: 26.11.28.0723
+Version: 26.11.29.0703
 Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 4eaa547ff6210549b40b61fe78edbf2a
-Size: 10006872
-Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314_26.11.28.0723_all.ipk
+MD5Sum: 4dc71b9d36fc00a7d64cd1dca8b4a2e2
+Size: 10010994
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314_26.11.29.0703_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.14
 Priority: optional
@@ -654,14 +654,14 @@ Description:  zebrane i dostosowane zrodla EPG roznych autorow
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-iptvplayer-public
-Version: 2026.11.27.01
+Version: 2026.11.28.01
 Depends: enigma2-plugin-extensions-e2iplayer-deps python3-pycurl duktape libwebp-bin python3-pillow
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: c471acb5e76410d50d5ddf65b3aad93a
-Size: 21177662
-Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.11.27.01_all.ipk
+MD5Sum: c874225cca6c32472aa705889cc65399
+Size: 21214794
+Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.11.28.01_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  IPTVplayerPublic
 Priority: optional
