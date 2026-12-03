@@ -602,40 +602,40 @@ Description:  dynamiczna regulacja jasno\xc5\x9bci LCD w u\xc5\x9bpieniu
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74
-Version: 26.12.02.1622
+Version: 26.12.03.0807
 Depends: enigma2-plugin-systemplugins-serviceapp, libxml2, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: d5987a1bd554d6c53d5733d1f0dd13e5
-Size: 9461132
-Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74_26.12.02.1622_all.ipk
+MD5Sum: db6a63ee3aaf2cc1aef822752e4f926b
+Size: 9458846
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74_26.12.03.0807_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.12
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2
-Version: 26.12.02.1622
+Version: 26.12.03.0806
 Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 246fc529e8a790325729a1a5c1c0c0ec
-Size: 9608554
-Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2_26.12.02.1622_all.ipk
+MD5Sum: 62215d19e2f04aea98ccae77cefdd2a8
+Size: 9607692
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2_26.12.03.0806_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.13
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314
-Version: 26.12.02.1622
+Version: 26.12.03.0807
 Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 68d9367858e6e43fbd464740b0a7a0bf
-Size: 10015636
-Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314_26.12.02.1622_all.ipk
+MD5Sum: 3e96dc81eefd82a5be56a6c8669c7026
+Size: 10012690
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314_26.12.03.0807_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.14
 Priority: optional
@@ -672,8 +672,8 @@ Depends: enigma2-plugin-extensions-e2iplayer-deps python3-pycurl duktape libwebp
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: e666e02ae9614b2246e629a82e625a30
-Size: 21377850
+MD5Sum: 08c5e4acd18ec88de6462288dbf26a64
+Size: 21377776
 Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.12.01.01_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  IPTVplayerPublic
@@ -988,25 +988,25 @@ Description:  Animowane ikony pogody dla skórki BlackHarmony
 Priority: optional
 
 Package: enigma2-plugin-picons--j00zeks-transparent-220x132-zet71
-Version: 26.08.14.0931
+Version: 26.11.30.2047
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 2a674fa797b68ecbbf762de14f5a3995
-Size: 13060920
-Filename: enigma2-plugin-picons--j00zeks-transparent-220x132-zet71_26.08.14.0931_all.ipk
+MD5Sum: 0b237b2b66a28e078efb9efe418fddba
+Size: 13623000
+Filename: enigma2-plugin-picons--j00zeks-transparent-220x132-zet71_26.11.30.2047_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  zebrane transparentne pikony kolegi zet71, azman, endriu i innych
 Priority: optional
 
 Package: enigma2-plugin-picons--j00zeks-transparent-400x170-zet71
-Version: 26.08.14.0931
+Version: 26.11.30.2047
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: d7abb6eb09254be5f971451ed90a048f
-Size: 9400294
-Filename: enigma2-plugin-picons--j00zeks-transparent-400x170-zet71_26.08.14.0931_all.ipk
+MD5Sum: 00a72684c523f0115ea8e13107db1986
+Size: 10424810
+Filename: enigma2-plugin-picons--j00zeks-transparent-400x170-zet71_26.11.30.2047_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  zebrane transparentne pikony kolegi zet71, azma, endriu i innych
 Priority: optional
