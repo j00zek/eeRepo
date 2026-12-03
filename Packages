@@ -4,8 +4,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: bc7dc9b88d5c6354bac5c57554ca7151
-Size: 36834
+MD5Sum: 16d282303c4c1bf2006c2341574cb179
+Size: 36836
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-disappear-dots_26.01.16.0618_all.ipk
 Source: NA
 Description:  allanimatedbuttons
@@ -17,7 +17,7 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 981e43268512184c05c0dbd42668b44a
+MD5Sum: e40c8550890ccbdb2662984e861683b4
 Size: 15062
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-growing-circles_26.01.16.0618_all.ipk
 Source: NA
@@ -30,8 +30,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 806f19af9d23e5bc575ce6ebf5a71a91
-Size: 12194
+MD5Sum: bf09243911c6d0b0a38173e0f184f037
+Size: 12196
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-growing-dots_26.01.16.0618_all.ipk
 Source: NA
 Description:  allanimatedbuttons
@@ -43,8 +43,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 2db31c8908a99eda2be084c35552aded
-Size: 67738
+MD5Sum: 110e842be49d66a15cd7f5bdfa4a0801
+Size: 67740
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-jump-dots_26.01.16.0618_all.ipk
 Source: NA
 Description:  allanimatedbuttons
@@ -56,8 +56,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: d7efe4b62a7ecfd8e6bfe8ee1d338a77
-Size: 8350
+MD5Sum: 4da256709aff989de848b4ce62d7378c
+Size: 8348
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-moving-rectangle_26.01.16.0618_all.ipk
 Source: NA
 Description:  allanimatedbuttons
@@ -69,8 +69,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 8098f7a2ef3d1a4955d2578caa76285f
-Size: 19910
+MD5Sum: 729227074ceb25c6c06b13e0e2fcf858
+Size: 19908
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-rotating-square_26.01.16.0618_all.ipk
 Source: NA
 Description:  allanimatedbuttons
@@ -82,8 +82,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 4640c4f4f2559654ba1795947b9b3c70
-Size: 38434
+MD5Sum: 6f3ab78288905b6d1578c4c986149903
+Size: 38436
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-running-dots_26.01.16.0618_all.ipk
 Source: NA
 Description:  allanimatedbuttons
@@ -95,7 +95,7 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: c381a3e4534de5110dd35e7ded406e0d
+MD5Sum: de8d58b08e508a4cffd631eaa2ee7857
 Size: 8088
 Filename: e2-j00zeks-bh-addon-allanimatedbuttons-spinning-belt_26.01.16.0618_all.ipk
 Source: NA
@@ -108,8 +108,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 11f80aedae6ff3f1b49e59583902d8c0
-Size: 534128
+MD5Sum: f97120eb1fd88f18138c7fc84f71707c
+Size: 534130
 Filename: e2-j00zeks-bh-addon-allbars-bar-black-menu_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbars
@@ -121,8 +121,8 @@ Depends: enigma2---j00zeks-components enigma2-plugin-skins--j00zeks-blackharmony
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 2c1ed34a070c6778c11bc05d0c03af3e
-Size: 1730540
+MD5Sum: c0e1caff2a68ecd21349434a35107003
+Size: 1730536
 Filename: e2-j00zeks-bh-addon-allbars-bar-gold-menu_26.01.16.0618_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  blackharmonyfhd addon
@@ -134,8 +134,8 @@ Depends: enigma2---j00zeks-components enigma2-plugin-skins--j00zeks-blackharmony
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 8500a541fa224c1699cd98725d65006e
-Size: 31066
+MD5Sum: 91d88cb1f642ff78e788e33e8fed3d13
+Size: 31068
 Filename: e2-j00zeks-bh-addon-allbars-bar-gray-menu_26.01.16.0618_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  blackharmonyfhd addon
@@ -147,8 +147,8 @@ Depends: enigma2---j00zeks-components enigma2-plugin-skins--j00zeks-blackharmony
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 8bfdfa8efc0f722bf0edf3e133ec7ec3
-Size: 1356574
+MD5Sum: ff11e6e38ff2b00084f189d016270135
+Size: 1356570
 Filename: e2-j00zeks-bh-addon-allbars-bar-green-menu_26.01.16.0618_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  blackharmonyfhd addon
@@ -160,8 +160,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 50d69190a17698db46b6208cbe380863
-Size: 18316
+MD5Sum: 21ec75b3e1f0931f87c6796807d3b20e
+Size: 18318
 Filename: e2-j00zeks-bh-addon-allbuttons-belt-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -173,8 +173,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 065ce36a6fc301e71c9aac05329e76bd
-Size: 19280
+MD5Sum: aa52cd3b56a3d7a85f8f6b4d01190837
+Size: 19278
 Filename: e2-j00zeks-bh-addon-allbuttons-circle-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -186,8 +186,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 4d9de9a9bdc2c72634608549d68b6f98
-Size: 44356
+MD5Sum: 847a10691c0bb61b979c21a8b3da7f66
+Size: 44358
 Filename: e2-j00zeks-bh-addon-allbuttons-diamonds-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -199,8 +199,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: d6ae12bb463a4223414be0480a91b3cd
-Size: 11264
+MD5Sum: e0fd61aaca31dd330df92142c649b01d
+Size: 11262
 Filename: e2-j00zeks-bh-addon-allbuttons-donut-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -212,8 +212,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 1a50f1b4f8944d4b01c96ca99c4f3cde
-Size: 15256
+MD5Sum: be6bec98e8256237d1dd707e542fed15
+Size: 15250
 Filename: e2-j00zeks-bh-addon-allbuttons-life-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -225,8 +225,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 09ff952d3751dd0e2cf3d61572813634
-Size: 27808
+MD5Sum: 79968f3a57566d52fd1fd3ded53e3ac5
+Size: 27806
 Filename: e2-j00zeks-bh-addon-allbuttons-lights-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -238,8 +238,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 01f6147cfb7eef5e3aca9f640a8486aa
-Size: 11844
+MD5Sum: c009a95557c76be64413db5968f92540
+Size: 11842
 Filename: e2-j00zeks-bh-addon-allbuttons-oval-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -251,8 +251,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: cba7652491247c14a6ccaa13b3bfd09c
-Size: 11566
+MD5Sum: 915a2359eda9bcb0612568055434704a
+Size: 11570
 Filename: e2-j00zeks-bh-addon-allbuttons-quad-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -264,8 +264,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 8248d492122e8a827ac222a614b896b2
-Size: 8498
+MD5Sum: b7e6cf75463999357be96bb5cc647a21
+Size: 8500
 Filename: e2-j00zeks-bh-addon-allbuttons-rectangle-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -277,7 +277,7 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 41bc2b101202aa127f2a3c7217485c3c
+MD5Sum: 4227ea5d1b9abc352b9e1a311a28d399
 Size: 25370
 Filename: e2-j00zeks-bh-addon-allbuttons-rectangle-light-blue-buttons_26.01.16.0618_all.ipk
 Source: NA
@@ -290,8 +290,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 968396d524a7b1c2446622788c76292e
-Size: 33630
+MD5Sum: b407fe2e6768a1a544332896c9a25991
+Size: 33634
 Filename: e2-j00zeks-bh-addon-allbuttons-rectangle-mixed-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -303,8 +303,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 3f3bd75cf22f865131182c4f38cd4638
-Size: 41250
+MD5Sum: eb9a947e88d5834bb867679ed12533ad
+Size: 41258
 Filename: e2-j00zeks-bh-addon-allbuttons-standard-mixed-buttons_26.01.16.0618_all.ipk
 Source: NA
 Description:  allbuttons
@@ -316,8 +316,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: d2ad647172353c3f6bdf74d7f5988ed8
-Size: 5910
+MD5Sum: b01b6656687c468d373a0c9c7700af22
+Size: 5912
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style1_26.01.16.0618_all.ipk
 Source: NA
 Description:  allOnOffSwitches
@@ -329,8 +329,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: b32a5adaf4866ddb455ede81ed8df9e1
-Size: 5190
+MD5Sum: fa1f57a21374d31383f8c4dbf739dd7f
+Size: 5196
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style2_26.01.16.0618_all.ipk
 Source: NA
 Description:  allOnOffSwitches
@@ -342,8 +342,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 8c5912a46d387550662eacfe9c86462e
-Size: 4318
+MD5Sum: 06bd8818444e875f67947464b47a792b
+Size: 4324
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style3_26.01.16.0618_all.ipk
 Source: NA
 Description:  allOnOffSwitches
@@ -355,8 +355,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 1654943d4ff13499c321efc66dfaaf9d
-Size: 4784
+MD5Sum: 4a468633e383a53ccd9c07cc6ae6fae5
+Size: 4788
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style4_26.01.16.0618_all.ipk
 Source: NA
 Description:  allOnOffSwitches
@@ -368,8 +368,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: cb781520b93b84b3622fd9e2aa667169
-Size: 8348
+MD5Sum: 30feb5de2c15674c8e804951224a71b5
+Size: 8354
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style5_26.01.16.0618_all.ipk
 Source: NA
 Description:  allOnOffSwitches
@@ -381,8 +381,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: a5aa4f73944e7ffaf1dcd074d02d6c51
-Size: 5930
+MD5Sum: 67df27abcd120e3d33cd16353fab6a0e
+Size: 5934
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style6_26.01.16.0618_all.ipk
 Source: NA
 Description:  allOnOffSwitches
@@ -394,7 +394,7 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 114299b49f43ab7731ce7daf53816d26
+MD5Sum: ec3ee590263d9dbb707b741e7034d4ae
 Size: 9432
 Filename: e2-j00zeks-bh-addon-allonoffswitches-style7_26.01.16.0618_all.ipk
 Source: NA
@@ -407,7 +407,7 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: f6b707745bb8fede30ed9dba9b39ff2d
+MD5Sum: 2b7070e57c6b7edae4d19420285f2c2d
 Size: 2007466
 Filename: e2-j00zeks-bh-addon-userspacks-screensbyciacho_26.01.16.0618_all.ipk
 Source: NA
@@ -420,8 +420,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 8ca5843dea69dcb13210c15ea7e47ab6
-Size: 59494
+MD5Sum: 2d8cc9260bea4d804ab505fdeb5be126
+Size: 59492
 Filename: e2-j00zeks-bh-addon-userspacks-screensbyjac_26.01.16.0618_all.ipk
 Source: NA
 Description:  allscreens
@@ -433,8 +433,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: b785f90df013f082e07fb25edbf10e8d
-Size: 104854
+MD5Sum: a8c03266072501bd930cebbc2d794dd7
+Size: 104856
 Filename: e2-j00zeks-bh-addon-userspacks-screensbykos_26.01.16.0618_all.ipk
 Source: NA
 Description:  allscreens
@@ -446,8 +446,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 694489ec276c9dcb90520ffca17aaaa6
-Size: 5592
+MD5Sum: ff0eddce68cb95d11a80bfc4e6f9b7eb
+Size: 5594
 Filename: e2-j00zeks-bh-addon-userspacks-screensbymario_26.01.16.0618_all.ipk
 Source: NA
 Description:  allscreens
@@ -459,8 +459,8 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: af02c3c4ebfbff63e97985c8abd7a83a
-Size: 381730
+MD5Sum: b8828b6da408c85402cd52e6e6c571b8
+Size: 381728
 Filename: e2-j00zeks-bh-addon-userspacks-screensbynpf46_26.01.16.0618_all.ipk
 Source: NA
 Description:  allscreens
@@ -472,7 +472,7 @@ Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: cc7b392250ef62ed3821da181cee053f
+MD5Sum: ce381fcc7e9007f70e6b3a4f2d078c8c
 Size: 235274
 Filename: e2-j00zeks-bh-addon-userspacks-variousauthorspack_26.01.16.0618_all.ipk
 Source: NA
@@ -672,8 +672,8 @@ Depends: enigma2-plugin-extensions-e2iplayer-deps python3-pycurl duktape libwebp
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 24d229237155fc3c54574c96cfd19e05
-Size: 21376932
+MD5Sum: e666e02ae9614b2246e629a82e625a30
+Size: 21377850
 Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.12.01.01_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  IPTVplayerPublic
@@ -1012,14 +1012,14 @@ Description:  zebrane transparentne pikony kolegi zet71, azma, endriu i innych
 Priority: optional
 
 Package: enigma2-plugin-skins--j00zeks-blackharmonyfhd
-Version: 26.12.01.1713
+Version: 26.12.03.0706
 Depends: enigma2---j00zeks-components enigma2-plugin-extensions--j00zeks-userskin
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 21726732fae3998d52ee0c221e167ed0
-Size: 24697238
-Filename: enigma2-plugin-skins--j00zeks-blackharmonyfhd_26.12.01.1713_all.ipk
+MD5Sum: a62c8343d794cd11ae0891ed7f5522be
+Size: 24701390
+Filename: enigma2-plugin-skins--j00zeks-blackharmonyfhd_26.12.03.0706_all.ipk
 Source: NA
 Description:  crash BlackHarmonyFHD multi image version mod by j00zek and friends
 Priority: optional
