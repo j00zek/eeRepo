@@ -667,14 +667,14 @@ Description:  zebrane i dostosowane zrodla EPG roznych autorow
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-iptvplayer-public
-Version: 2026.12.01.01
+Version: 2026.12.03.01
 Depends: enigma2-plugin-extensions-e2iplayer-deps python3-pycurl duktape libwebp-bin python3-pillow
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 08c5e4acd18ec88de6462288dbf26a64
-Size: 21377776
-Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.12.01.01_all.ipk
+MD5Sum: 60414e3a51720d55789f3d4f9f1e559d
+Size: 21377780
+Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.12.03.01_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  IPTVplayerPublic
 Priority: optional
@@ -718,14 +718,14 @@ Description:  min.automatyczne usypianie przy braku aktywnosci
 Priority: optional
 
 Package: enigma2-plugin-extensions--j00zeks-mod-startuptostandby
-Version: 26.11.15.0728
+Version: 26.12.04.1238
 Depends: enigma2---j00zeks-components
 Section: utils
 Architecture: all
 Maintainer: j00zek
-MD5Sum: 9acbaac07b91c2a78fe544929934421c
-Size: 9218
-Filename: enigma2-plugin-extensions--j00zeks-mod-startuptostandby_26.11.15.0728_all.ipk
+MD5Sum: 0eb67d7c23d3d8ebc01243bdcfcf4b33
+Size: 9514
+Filename: enigma2-plugin-extensions--j00zeks-mod-startuptostandby_26.12.04.1238_all.ipk
 Source: http://github.com/j00zek/eePlugins
 Description:  usypia tuner po restarcie tylko gdy tuner wczesniej spal
 Priority: optional
