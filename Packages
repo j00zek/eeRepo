@@ -1,0 +1,1053 @@
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-disappear-dots
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 16d282303c4c1bf2006c2341574cb179
+Size: 36836
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-disappear-dots_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-growing-circles
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: e40c8550890ccbdb2662984e861683b4
+Size: 15062
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-growing-circles_26.01.16.0618_all.ipk
+Source: NA
+Description:  animowane klawisze w strylu rosn\xc4\x85cych k\xc3\xb3\xc5\x82ek
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-growing-dots
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: bf09243911c6d0b0a38173e0f184f037
+Size: 12196
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-growing-dots_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-jump-dots
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 110e842be49d66a15cd7f5bdfa4a0801
+Size: 67740
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-jump-dots_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-moving-rectangle
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 4da256709aff989de848b4ce62d7378c
+Size: 8348
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-moving-rectangle_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-rotating-square
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 729227074ceb25c6c06b13e0e2fcf858
+Size: 19908
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-rotating-square_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-running-dots
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 6f3ab78288905b6d1578c4c986149903
+Size: 38436
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-running-dots_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allanimatedbuttons-spinning-belt
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: de8d58b08e508a4cffd631eaa2ee7857
+Size: 8088
+Filename: e2-j00zeks-bh-addon-allanimatedbuttons-spinning-belt_26.01.16.0618_all.ipk
+Source: NA
+Description:  allanimatedbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbars-bar-black-menu
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: f97120eb1fd88f18138c7fc84f71707c
+Size: 534130
+Filename: e2-j00zeks-bh-addon-allbars-bar-black-menu_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbars
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbars-bar-gold-menu
+Version: 26.01.16.0618
+Depends: enigma2---j00zeks-components enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: c0e1caff2a68ecd21349434a35107003
+Size: 1730536
+Filename: e2-j00zeks-bh-addon-allbars-bar-gold-menu_26.01.16.0618_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  blackharmonyfhd addon
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbars-bar-gray-menu
+Version: 26.01.16.0618
+Depends: enigma2---j00zeks-components enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 91d88cb1f642ff78e788e33e8fed3d13
+Size: 31068
+Filename: e2-j00zeks-bh-addon-allbars-bar-gray-menu_26.01.16.0618_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  blackharmonyfhd addon
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbars-bar-green-menu
+Version: 26.01.16.0618
+Depends: enigma2---j00zeks-components enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ff11e6e38ff2b00084f189d016270135
+Size: 1356570
+Filename: e2-j00zeks-bh-addon-allbars-bar-green-menu_26.01.16.0618_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  blackharmonyfhd addon
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-belt-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 21ec75b3e1f0931f87c6796807d3b20e
+Size: 18318
+Filename: e2-j00zeks-bh-addon-allbuttons-belt-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-circle-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: aa52cd3b56a3d7a85f8f6b4d01190837
+Size: 19278
+Filename: e2-j00zeks-bh-addon-allbuttons-circle-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-diamonds-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 847a10691c0bb61b979c21a8b3da7f66
+Size: 44358
+Filename: e2-j00zeks-bh-addon-allbuttons-diamonds-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-donut-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: e0fd61aaca31dd330df92142c649b01d
+Size: 11262
+Filename: e2-j00zeks-bh-addon-allbuttons-donut-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-life-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: be6bec98e8256237d1dd707e542fed15
+Size: 15250
+Filename: e2-j00zeks-bh-addon-allbuttons-life-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-lights-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 79968f3a57566d52fd1fd3ded53e3ac5
+Size: 27806
+Filename: e2-j00zeks-bh-addon-allbuttons-lights-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-oval-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: c009a95557c76be64413db5968f92540
+Size: 11842
+Filename: e2-j00zeks-bh-addon-allbuttons-oval-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-quad-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 915a2359eda9bcb0612568055434704a
+Size: 11570
+Filename: e2-j00zeks-bh-addon-allbuttons-quad-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-rectangle-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: b7e6cf75463999357be96bb5cc647a21
+Size: 8500
+Filename: e2-j00zeks-bh-addon-allbuttons-rectangle-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-rectangle-light-blue-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 4227ea5d1b9abc352b9e1a311a28d399
+Size: 25370
+Filename: e2-j00zeks-bh-addon-allbuttons-rectangle-light-blue-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-rectangle-mixed-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: b407fe2e6768a1a544332896c9a25991
+Size: 33634
+Filename: e2-j00zeks-bh-addon-allbuttons-rectangle-mixed-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allbuttons-standard-mixed-buttons
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: eb9a947e88d5834bb867679ed12533ad
+Size: 41258
+Filename: e2-j00zeks-bh-addon-allbuttons-standard-mixed-buttons_26.01.16.0618_all.ipk
+Source: NA
+Description:  allbuttons
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style1
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: b01b6656687c468d373a0c9c7700af22
+Size: 5912
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style1_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style2
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: fa1f57a21374d31383f8c4dbf739dd7f
+Size: 5196
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style2_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style3
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 06bd8818444e875f67947464b47a792b
+Size: 4324
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style3_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style4
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 4a468633e383a53ccd9c07cc6ae6fae5
+Size: 4788
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style4_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style5
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 30feb5de2c15674c8e804951224a71b5
+Size: 8354
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style5_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style6
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 67df27abcd120e3d33cd16353fab6a0e
+Size: 5934
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style6_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-allonoffswitches-style7
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ec3ee590263d9dbb707b741e7034d4ae
+Size: 9432
+Filename: e2-j00zeks-bh-addon-allonoffswitches-style7_26.01.16.0618_all.ipk
+Source: NA
+Description:  allOnOffSwitches
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-userspacks-screensbyciacho
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 2b7070e57c6b7edae4d19420285f2c2d
+Size: 2007466
+Filename: e2-j00zeks-bh-addon-userspacks-screensbyciacho_26.01.16.0618_all.ipk
+Source: NA
+Description:  allscreens
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-userspacks-screensbyjac
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 2d8cc9260bea4d804ab505fdeb5be126
+Size: 59492
+Filename: e2-j00zeks-bh-addon-userspacks-screensbyjac_26.01.16.0618_all.ipk
+Source: NA
+Description:  allscreens
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-userspacks-screensbykos
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: a8c03266072501bd930cebbc2d794dd7
+Size: 104856
+Filename: e2-j00zeks-bh-addon-userspacks-screensbykos_26.01.16.0618_all.ipk
+Source: NA
+Description:  allscreens
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-userspacks-screensbymario
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ff0eddce68cb95d11a80bfc4e6f9b7eb
+Size: 5594
+Filename: e2-j00zeks-bh-addon-userspacks-screensbymario_26.01.16.0618_all.ipk
+Source: NA
+Description:  allscreens
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-userspacks-screensbynpf46
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: b8828b6da408c85402cd52e6e6c571b8
+Size: 381728
+Filename: e2-j00zeks-bh-addon-userspacks-screensbynpf46_26.01.16.0618_all.ipk
+Source: NA
+Description:  allscreens
+Priority: optional
+
+Package: e2-j00zeks-bh-addon-userspacks-variousauthorspack
+Version: 26.01.16.0618
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ce381fcc7e9007f70e6b3a4f2d078c8c
+Size: 235274
+Filename: e2-j00zeks-bh-addon-userspacks-variousauthorspack_26.01.16.0618_all.ipk
+Source: NA
+Description:  screens by abdi, aidan76, fhroma, Homar, moons, rafalcool, seven
+Priority: optional
+
+Package: e2kodi-skin-blackharmony
+Version: 25.12.12.0914
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 872aa0c5548e84c1ac850f2a5642a49b
+Size: 507558
+Filename: e2kodi-skin-blackharmony_25.12.12.0914_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Standardowa skorka do e2Kodi
+Priority: optional
+
+Package: e2kodi-skin-endriu-blackharmony-player-pig
+Version: 25.06.03.0652
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 867f09ffe35f6095dff525598f058ccf
+Size: 900192
+Filename: e2kodi-skin-endriu-blackharmony-player-pig_25.06.03.0652_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Dodatkowa skorka do e2Kodi
+Priority: optional
+
+Package: e2kodi-skin-endriu-blackharmony
+Version: 25.06.03.0637
+Depends: enigma2-plugin-extensions--j00zeks-e2kodi
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: fc4630a73d5dc4f2afc37a3c3bc8b1fc
+Size: 902162
+Filename: e2kodi-skin-endriu-blackharmony_25.06.03.0637_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Dodatkowa skorka do e2Kodi
+Priority: optional
+
+Package: e2kodi-skin-endriu-blue-line
+Version: 25.06.03.0640
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 4d506106be649046acf446785a4ec960
+Size: 898762
+Filename: e2kodi-skin-endriu-blue-line_25.06.03.0640_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Dodatkowa skorka do e2Kodi
+Priority: optional
+
+Package: e2kodi-skin-sq9-fullhdline
+Version: 25.09.02.1051
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: bf3177a2fd1b169ac9d855b9b4c9af4d
+Size: 477392
+Filename: e2kodi-skin-sq9-fullhdline_25.09.02.1051_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Standardowa skorka do e2Kodi
+Priority: optional
+
+Package: e2kodi-skin-sq9-pli-fullnighthd-mod-m-py3
+Version: 25.09.02.1051
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 8bc5226b7da36fe59500f0fd6ac82179
+Size: 478036
+Filename: e2kodi-skin-sq9-pli-fullnighthd-mod-m-py3_25.09.02.1051_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Standardowa skorka do e2Kodi
+Priority: optional
+
+Package: enigma2---j00zeks-components
+Version: 26.07.14.1304
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: f669dd0f1953304f2a8bdb1ee8da57ce
+Size: 145602
+Filename: enigma2---j00zeks-components_26.07.14.1304_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  e2 components used in varius packages
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-advancedfreeplayer
+Version: 26.11.22.0801
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ca579a3b6c2df31a127f45c3d401729f
+Size: 235648
+Filename: enigma2-plugin-extensions--j00zeks-advancedfreeplayer_26.11.22.0801_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  plays videos using system and serviceapp routines, also downloads covers
+ and movie infos from tmdb
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-alternativesoftcammanager
+Version: 26.11.22.0813
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: fdb09fbae8ee680610b305e816e3b815
+Size: 14958
+Filename: enigma2-plugin-extensions--j00zeks-alternativesoftcammanager_26.11.22.0813_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  manages softcams
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-dynamiclcdbrightness
+Version: 26.11.22.0809
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: b5353e05b0d90fd6a88b13408114d4fe
+Size: 13534
+Filename: enigma2-plugin-extensions--j00zeks-dynamiclcdbrightness_26.11.22.0809_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  dynamiczna regulacja jasno\xc5\x9bci LCD w u\xc5\x9bpieniu
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74
+Version: 26.12.06.1348
+Depends: enigma2-plugin-systemplugins-serviceapp, libxml2, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: fd668d32cd5f6a4a806c8f8821f97b90
+Size: 9455340
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv751-atv74_26.12.06.1348_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.12
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2
+Version: 26.12.06.1348
+Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: d6d1c05c6292a724f8bafc6fd4ef6ab2
+Size: 9608942
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv76-hyperionx2_26.12.06.1348_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.13
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314
+Version: 26.12.06.1348
+Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 77afb2086a71731cf7af2ede4227574a
+Size: 10015580
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-atv8-py314_26.12.06.1348_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  obs\xc5\x82uga wtyczek Kodi-drm pod E2 z python 3.14
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-e2kodi-player-p313
+Version: 26.12.15.1732
+Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 412252e53323f0e2719fa1ade8773dc6
+Size: 27492378
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-player-p313_26.12.15.1732_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Nowa wersja z wlasnym exteplayer3 pod python 3.13
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-e2kodi-player-p314
+Version: 26.12.15.1733
+Depends: duktape, enigma2-plugin-systemplugins-serviceapp, libxml2, python3-beautifulsoup4, python3-core, python3-ctypes, python3-futures3, python3-isodate, python3-lxml, python3-misc, python3-pkgutil, python3-pycountry, python3-pycryptodome, python3-pycurl, python3-requests, python3-shell, python3-singledispatch, python3-pysocks, python3-websocket-client, python3-sqlite3, python3-trio, python3-zoneinfo
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 0d00d8d7cd8d19229877be70ac2526d1
+Size: 27902512
+Filename: enigma2-plugin-extensions--j00zeks-e2kodi-player-p314_26.12.15.1733_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Nowa wersja z wlasnym exteplayer3 pod python 3.14
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-epg-additional-pl-sources
+Version: 26.11.17.0954
+Depends: python3-lxml
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 08478ff31c3226eff69ee49b87e0853d
+Size: 211660
+Filename: enigma2-plugin-extensions--j00zeks-epg-additional-pl-sources_26.11.17.0954_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  zebrane i dostosowane zrodla EPG roznych autorow
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-iptvplayer-public
+Version: 2026.12.14.01
+Depends: enigma2-plugin-extensions-e2iplayer-deps python3-pycurl duktape libwebp-bin python3-pillow
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ee7ecc6524ceb2b9c300ffc064788917
+Size: 21543390
+Filename: enigma2-plugin-extensions--j00zeks-iptvplayer-public_2026.12.14.01_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  IPTVplayerPublic
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-j00zekbouquets
+Version: 26.06.30.1059
+Depends: enigma2---j00zeks-components
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 30f6edd7de4f2d47664ea30dd4678caf
+Size: 31462
+Filename: enigma2-plugin-extensions--j00zeks-j00zekbouquets_26.06.30.1059_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  synchronizuje listy kanalow NC i CP
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-j00zekopkgmgr
+Version: 26.06.04.0649
+Depends: enigma2---j00zeks-components, python3-requests
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ac59c2d638b05900d481fe01bd9effe9
+Size: 44546
+Filename: enigma2-plugin-extensions--j00zeks-j00zekopkgmgr_26.06.04.0649_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Alternatywny menadzer opkg
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-mod-autoshutdown
+Version: 24.05.15.0715
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: b562bf7127e261864daebeb9979c20be
+Size: 16322
+Filename: enigma2-plugin-extensions--j00zeks-mod-autoshutdown_24.05.15.0715_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  min.automatyczne usypianie przy braku aktywnosci
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-mod-startuptostandby
+Version: 26.12.04.1238
+Depends: enigma2---j00zeks-components
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 0eb67d7c23d3d8ebc01243bdcfcf4b33
+Size: 9514
+Filename: enigma2-plugin-extensions--j00zeks-mod-startuptostandby_26.12.04.1238_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  usypia tuner po restarcie tylko gdy tuner wczesniej spal
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-msnweather-np
+Version: 26.08.23.0623
+Depends: enigma2---j00zeks-components
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: eee295f29d63020e2fa9c8c8d356f2b2
+Size: 1703434
+Filename: enigma2-plugin-extensions--j00zeks-msnweather-np_26.08.23.0623_all.ipk
+Description:  Pogoda i dane o jakosci powietrza z MSN, airly, GIOS, looko2 i innych
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-mymemories
+Version: 23.04.27.1651
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 995c660863627131457c5013723149cf
+Size: 22076
+Filename: enigma2-plugin-extensions--j00zeks-mymemories_23.04.27.1651_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  wyswietla zdjecia przy uruchamianiu lub budzeniu tunera
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-oscamstatus-mod-kos
+Version: 24.01.22.1624
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 881fb6db2418772f1ab3791fd1dd1e6a
+Size: 50940
+Filename: enigma2-plugin-extensions--j00zeks-oscamstatus-mod-kos_24.01.22.1624_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  wersja zmodyfikowana przez kolegę Kos
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-ovh-epg
+Version: 26.11.20.0925
+Depends: python3-lxml
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 72f31eeb4f8afa9acacd372ae60a17e2
+Size: 70994
+Filename: enigma2-plugin-extensions--j00zeks-ovh-epg_26.11.20.0925_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Wtyczka mapuje referencje do EPG kana\xc5\x82ow z serwisu ovh
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-shoutcast-mod-kos
+Version: 26.07.14.1306
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 37805f2ded2d743e7e4cfa6339b4e6d2
+Size: 110476
+Filename: enigma2-plugin-extensions--j00zeks-shoutcast-mod-kos_26.07.14.1306_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  wersja zmodyfikowana przez koleg\xc4\x99 Kos
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-sportsviewer
+Version: 26.08.28.1556
+Section: utils
+Architecture: all
+Maintainer: TakiSobieLudek
+MD5Sum: 23301a0087a8fc693d6504aaf7bea3b1
+Size: 370432
+Filename: enigma2-plugin-extensions--j00zeks-sportsviewer_26.08.28.1556_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Grafik i wyniki na zywo mecz\xc3\xb3w r\xc3\xb3\xc5\xbcnych dyscyplin
+Priority: optional
+
+Package: enigma2-plugin-extensions--j00zeks-userskin
+Version: 26.11.16.0857
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 5a5af13ee5029b4e8c74bf8bd472ae19
+Size: 201112
+Filename: enigma2-plugin-extensions--j00zeks-userskin_26.11.16.0857_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  UserSkins configuration tool
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-burnt-by-adek-xpicon-size-220x132
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 51bbd72ca84cdd41b265273a46329a01
+Size: 232566
+Filename: enigma2-plugin-picons--j00zeks-animated-burnt-by-adek-xpicon-size-220x132_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Burnt by Adek is an animation displayed over the picon
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-burnt-by-adek-zzpicon-size-400x170
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 26aca26d89229fb38e39a8165e2d4a76
+Size: 498696
+Filename: enigma2-plugin-picons--j00zeks-animated-burnt-by-adek-zzpicon-size-400x170_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Burnt by Adek is an animation displayed over the zzpicon
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-flara-by-adek-xsize
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 8f7454739b3b7bb054c4e92beb72c7c6
+Size: 1052538
+Filename: enigma2-plugin-picons--j00zeks-animated-flara-by-adek-xsize_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Flara by Adek is an animation displayed over the picon
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-flara-by-adek-zzsize
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 0484a46aa58c58d3b1f44904deab3a0a
+Size: 2086672
+Filename: enigma2-plugin-picons--j00zeks-animated-flara-by-adek-zzsize_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Flara by Adek is an animation displayed over the picon
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-flara2-by-adek-xpicon-size-220x132
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: ae72cfbfff16875b44c9407d4f48defe
+Size: 1198416
+Filename: enigma2-plugin-picons--j00zeks-animated-flara2-by-adek-xpicon-size-220x132_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Efekt Flary wersja 2 autorstwa kolegi Adek o wielkości xpicon (220x132)
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-flara2-by-adek-zzpicon-size-400x170
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 761b7848626b2f1a8c09f3128ed27423
+Size: 2613732
+Filename: enigma2-plugin-picons--j00zeks-animated-flara2-by-adek-zzpicon-size-400x170_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Efekt flary autorstwa kolegi Adek
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-klisza-by-adek-xpicon-size-220x132
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: a0fb54e959053245c306ff5882423c93
+Size: 1303804
+Filename: enigma2-plugin-picons--j00zeks-animated-klisza-by-adek-xpicon-size-220x132_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Efekt ruchomej kliszy autorstwa kolegi Adek o wielkości xpicon (220x132)
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-klisza-by-adek-zzpicon-size-400x170
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 77531af50ee00d4c9d1a3ef23a79099c
+Size: 2999234
+Filename: enigma2-plugin-picons--j00zeks-animated-klisza-by-adek-zzpicon-size-400x170_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Efekt ruchomej kliszy autorstwa kolegi Adek o wielkości zzpicon
+ (400x170)
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-matrix-by-adek-xpicon
+Version: 18.10.07.1009
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: afd3553ddfa6d305d34a084842ca5d7d
+Size: 2409040
+Filename: enigma2-plugin-picons--j00zeks-animated-matrix-by-adek-xpicon_18.10.07.1009_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Animacja Matrix-a kolegi Adek o wielkości 220x132
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-oldmovie-by-adek-xpicon-size-220x132
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 8a4c0be1bd7a881b00d68c7a0ce9bfaa
+Size: 1931034
+Filename: enigma2-plugin-picons--j00zeks-animated-oldmovie-by-adek-xpicon-size-220x132_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Efekt starego filmu autorstwa kolegi Adek o wielkości xpicon (220x132)
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-animated-oldmovie-by-adek-zzpicon-size-400x170
+Version: 18.10.02.0739
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 345510faab5e1cf0d6e59190f648cfa7
+Size: 4434936
+Filename: enigma2-plugin-picons--j00zeks-animated-oldmovie-by-adek-zzpicon-size-400x170_18.10.02.0739_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Efekt starego filmu autorstwa kolegi Adek o wielkości zzpicon (400x170)
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-msnweather-animated-icons-deszcz-bez-parasolki
+Version: 23.10.16.1452
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 25eca1f6f82f79feb9be87fcd6d51827
+Size: 3908882
+Filename: enigma2-plugin-picons--j00zeks-msnweather-animated-icons-deszcz-bez-parasolki_23.10.16.1452_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Animowane ikony pogody dla skórki BlackHarmony
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-msnweather-animated-icons-deszcz-nad-parasolka
+Version: 23.10.16.1452
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: d0fb5144ca20e27f48b2d09cec0c324e
+Size: 4008962
+Filename: enigma2-plugin-picons--j00zeks-msnweather-animated-icons-deszcz-nad-parasolka_23.10.16.1452_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Animowane ikony pogody dla skórki BlackHarmony
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-msnweather-animated-icons-deszcz-pod-parasolka
+Version: 23.10.16.1453
+Depends: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 1c4c5fb50c4a42d7ddfa1069fe1f6a4d
+Size: 3882212
+Filename: enigma2-plugin-picons--j00zeks-msnweather-animated-icons-deszcz-pod-parasolka_23.10.16.1453_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  Animowane ikony pogody dla skórki BlackHarmony
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-transparent-220x132-zet71
+Version: 26.11.30.2047
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 0b237b2b66a28e078efb9efe418fddba
+Size: 13623000
+Filename: enigma2-plugin-picons--j00zeks-transparent-220x132-zet71_26.11.30.2047_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  zebrane transparentne pikony kolegi zet71, azman, endriu i innych
+Priority: optional
+
+Package: enigma2-plugin-picons--j00zeks-transparent-400x170-zet71
+Version: 26.11.30.2047
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 00a72684c523f0115ea8e13107db1986
+Size: 10424810
+Filename: enigma2-plugin-picons--j00zeks-transparent-400x170-zet71_26.11.30.2047_all.ipk
+Source: http://github.com/j00zek/eePlugins
+Description:  zebrane transparentne pikony kolegi zet71, azma, endriu i innych
+Priority: optional
+
+Package: enigma2-plugin-skins--j00zeks-blackharmonyfhd
+Version: 26.12.03.0706
+Depends: enigma2---j00zeks-components enigma2-plugin-extensions--j00zeks-userskin
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: a62c8343d794cd11ae0891ed7f5522be
+Size: 24701390
+Filename: enigma2-plugin-skins--j00zeks-blackharmonyfhd_26.12.03.0706_all.ipk
+Source: NA
+Description:  crash BlackHarmonyFHD multi image version mod by j00zek and friends
+Priority: optional
+
+Package: enigma2-plugin-skins--j00zeks-homar
+Version: 25.01.15.1339
+Depends: enigma2---j00zeks-components
+Section: utils
+Architecture: all
+Maintainer: j00zek
+MD5Sum: 40463df86e76d78cc15c777dfca3fb9a
+Size: 11463626
+Filename: enigma2-plugin-skins--j00zeks-homar_25.01.15.1339_all.ipk
+Source: NA
+Description:  skórki LCD dla tuneróœ Utimo4K,Solo4K,Duo4K,Uno4KSE pod różne  systemy
+ kolegi homar80
+Priority: optional
+
